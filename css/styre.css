@@ -1,0 +1,154 @@
+/* إعادة تعيين بسيطة لجميع العناصر */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif; /* يفضل استخدام خطوط عربية جمالية مثل Cairo أو Noto Sans Arabic */
+}
+
+body {
+    background-color: #f5f5f5; /* لون خلفية فاتح */
+    color: #333;
+    direction: rtl; /* يدعم اللغة العربية */
+}
+
+/* الترويسة الرئيسية */
+.main-header {
+    background-color: #ff6600; /* لون شبيه بألوان نون (برتقالي مميز) */
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+/* شريط البحث */
+.search-bar input {
+    padding: 8px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    width: 300px;
+}
+
+.search-bar button {
+    padding: 8px 15px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.cart-icon {
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* منطقة العرض الرئيسية */
+.hero-section {
+    background: url('') no-repeat center center/cover;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.shop-now-btn {
+    padding: 10px 20px;
+    background-color: #008080; /* لون ثانوي جذاب */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.shop-now-btn:hover {
+    background-color: #006666;
+}
+
+/* المنتجات */
+.products-container {
+    padding: 50px;
+}
+
+.products-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 30px;
+    color: #ff6600;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* تصميم شبكي متجاوب */
+    gap: 20px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.product-card .price {
+    color: #008080;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.add-to-cart {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* التذييل */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
